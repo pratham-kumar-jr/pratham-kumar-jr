@@ -8,7 +8,7 @@ Senior Backend Engineer with 5.5 years building cloud-native, multi-tenant SaaS 
 
 ## 🚀 Recently
 
-- **Real-time data sharing** — Led a Redshift data-sharing re-architecture for a large US EV charging company: found ~1 billion missing rows, proved the fix with an 86-test POC, and took partner data from 175 days stale to real time (~$13.8K/year avoided).
+- **Real-time data sharing** — Led a Redshift data-sharing re-architecture for a large US EV charging company: found large data gaps, proved the fix with an 86-test POC, and took partner data from 175 days stale to real time (~$13.8K/year avoided).
 - **Trust accounting** — Leading phase 1: versioned, admin-configured payout plans where every booking keeps its plan version.
 - **AI reporting assistant (POC)** — Claude answers only through fixed read-only tools; data scope comes from the verified login token; 156 tests plus prompt-injection evals.
 - **Team lead** — Leading a team of 2–3 engineers; on-call lead for hard incidents.
